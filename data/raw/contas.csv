@@ -1,0 +1,7 @@
+conta_id,cliente_id,tipo_conta,status_conta,data_abertura
+1001,1,corrente,ativa,2024-01-10
+1002,2,corrente,ativa,2024-02-15
+1003,3,corrente,ativa,2024-03-20
+1004,4,poupanca,ativa,2024-04-12
+1005,5,corrente,inativa,2024-05-05
+1006,6,corrente,ativa,2024-06-01

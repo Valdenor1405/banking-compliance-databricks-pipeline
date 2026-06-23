@@ -1,0 +1,6 @@
+regra_id,descricao,limite,severidade
+1,Transacao acima de 10000 reais,10000,alta
+2,Movimentacao em conta inativa,0,critica
+3,Cliente com perfil de risco alto,0,alta
+4,Transacao fora do horario comercial,0,media
+5,Multiplas transacoes no mesmo dia,3,media

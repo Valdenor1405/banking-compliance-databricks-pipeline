@@ -1,0 +1,7 @@
+cliente_id,nome,cpf,perfil_risco,data_cadastro,status_cliente
+1,Ana Souza,12345678901,baixo,2024-01-10,ativo
+2,Bruno Lima,98765432100,medio,2024-02-15,ativo
+3,Carlos Mendes,11122233344,alto,2024-03-20,ativo
+4,Daniela Rocha,55566677788,baixo,2024-04-12,ativo
+5,Eduardo Alves,99988877766,alto,2024-05-05,ativo
+6,Fernanda Dias,00011122233,medio,2024-06-01,ativo

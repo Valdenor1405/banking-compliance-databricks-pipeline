@@ -1,0 +1,44 @@
+{
+  "name": "banking-compliance-databricks-workflow",
+  "tasks": [
+    {
+      "task_key": "bronze_ingestion",
+      "notebook_task": {
+        "notebook_path": "/Repos/banking-compliance/notebooks/01_ingestao_bronze"
+      }
+    },
+    {
+      "task_key": "silver_transformation",
+      "depends_on": [
+        {
+          "task_key": "bronze_ingestion"
+        }
+      ],
+      "notebook_task": {
+        "notebook_path": "/Repos/banking-compliance/notebooks/02_transformacao_silver"
+      }
+    },
+    {
+      "task_key": "gold_compliance_rules",
+      "depends_on": [
+        {
+          "task_key": "silver_transformation"
+        }
+      ],
+      "notebook_task": {
+        "notebook_path": "/Repos/banking-compliance/notebooks/03_regras_compliance_gold"
+      }
+    },
+    {
+      "task_key": "audit_report",
+      "depends_on": [
+        {
+          "task_key": "gold_compliance_rules"
+        }
+      ],
+      "notebook_task": {
+        "notebook_path": "/Repos/banking-compliance/notebooks/04_relatorio_auditoria"
+      }
+    }
+  ]
+}
